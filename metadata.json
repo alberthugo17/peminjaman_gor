@@ -1,0 +1,6 @@
+{
+  "name": "SIM-GOR BINUS@Malang Draw.io Studio",
+  "description": "Studio revisi dan unduh 5 diagram sistem SIM-GOR BINUS@Malang (Use Case, Activity, State Machine, ERD binus_sports_erd, dan Class Diagram) dalam format proyek .drawio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
