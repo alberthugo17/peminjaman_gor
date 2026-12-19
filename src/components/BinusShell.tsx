@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import { ROLE_USERS } from '../sim/seed';
 import { UserRole } from '../sim/types';
+import studentAvatar from '../assets/images/avatar_binus_student_1797695368381.jpg';
 
 export type NavPageId =
   | 'dashboard'
@@ -122,7 +123,7 @@ export const BinusShell: React.FC<BinusShellProps> = ({
               className="flex items-center gap-2 rounded-full focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0090d4]"
             >
               <img
-                src="/src/assets/images/avatar_binus_student_1797695368381.jpg"
+                src={studentAvatar}
                 alt={user.name}
                 referrerPolicy="no-referrer"
                 className="h-8 w-8 rounded-full object-cover border border-slate-200"
